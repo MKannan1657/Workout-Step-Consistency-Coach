@@ -11,3 +11,5 @@ database/*.db
 Thumbs.db
 .pytest_cache/
 .coverage
+.vscode/
+.streamlit/
